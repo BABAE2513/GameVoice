@@ -1,0 +1,19 @@
+{
+  "name": "GameVoice — Roblox Voice & Text Chat",
+  "short_name": "GameVoice",
+  "description": "External voice and text chat PWA for Roblox players, pairing players on the same Roblox server into a common room.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090d16",
+  "theme_color": "#10b981",
+  "categories": ["games", "utilities", "social"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

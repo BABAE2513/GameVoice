@@ -1,0 +1,6 @@
+{
+  "name": "GameVoice",
+  "description": "External voice and text chat PWA for Roblox players, automatically grouping players on the same game server into real-time voice and text rooms.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
